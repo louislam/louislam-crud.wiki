@@ -1,5 +1,3 @@
-# Welcome to the louislam-crud wiki!
-
 # LouisCRUD Functions for Creating a Structure
 
 | Function Name    |  Description  
