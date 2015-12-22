@@ -1,13 +1,13 @@
-# SlimLouisCRUD Functions for Creating a Structure
+# LouisCRUD Functions for Creating a Structure
 
 | Function Name    |  Description  
 | ------------- | :----| 
-| add(closure) | |
+| add(routeName, closure, [tableName, displayName]) | |
 | config(closure) | |
 | run() | |
 | getSlim() | |
 
-# SlimLouisCRUD Functions Used in a Route
+# LouisCRUD Functions Used in a Route
 
 | Function Name    |  Description  
 | ------------- | :----| 
