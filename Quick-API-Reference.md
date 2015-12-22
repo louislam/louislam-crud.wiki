@@ -1,3 +1,22 @@
+# Basic Template
+
+```php
+<?php
+require "vendor/autoload.php";
+use LouisLam\CRUD\SlimLouisCRUD;
+use RedBeanPHP\R;
+
+R::setup('sqlite:dbfile.db');
+
+$crud = new SlimLouisCRUD();
+
+$crud->add("book", function () use ($crud) {
+    $crud->showFields("id", "title",  "date");
+});
+
+$crud->run();
+```
+
 # LouisCRUD Functions for Creating a Structure
 
 | Function Name    |  Description  
