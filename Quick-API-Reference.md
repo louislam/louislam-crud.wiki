@@ -1,3 +1,7 @@
+# Quick Notes
+
+* URL: http://<your hostname>/index.php/crud/<routeName>
+
 # Basic Template
 
 ```php
