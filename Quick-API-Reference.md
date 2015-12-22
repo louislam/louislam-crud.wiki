@@ -1,6 +1,14 @@
 # Table of Content
+1. Installation
+1. [Database Setup](http://www.redbeanphp.com/index.php?p=/connection)
+1. Basic Idea
+1. [Quick Notes](#quick-notes)
+1. [Basic Template](#basic-template)
+1. LouisCRUD Functions for Creating a Structure
+1. LouisCRUD Functions Used in a Route
+1. Field
+1. Field Type
 
-* [Database Setup](http://www.redbeanphp.com/index.php?p=/connection)
 
 # Quick Notes
 
