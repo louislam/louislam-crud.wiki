@@ -15,6 +15,10 @@
 | showFields([...]) | |
 | hideFields([...]) | |
 | hideAllFields()| |
+| create(closure)| |
+| edit(closure)| |
+| listView(closure)| |
+| notFound() | |
 
 # Field
 
