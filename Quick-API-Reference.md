@@ -12,6 +12,8 @@
 | Function Name    |  Description  
 | ------------- | :----| 
 | field(fieldName) | |
+| find(clause, data) | |
+| findAll(clause) | |
 | showFields([...]) | |
 | hideFields([...]) | |
 | hideAllFields()| |
