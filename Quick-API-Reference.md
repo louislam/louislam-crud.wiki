@@ -57,6 +57,26 @@ $crud->run();
 
 # FieldType
 
-*
+```php
+$crud->field("active")->setFieldType(new TrueFalse());
+```
 
-
+| OBject Name    |  Description  
+| ------------- | :----| 
+| new Hidden() | |
+| new TextField() | |
+| new Email() | |
+| new Date() | |
+| new Password() | |
+| new PasswordWithConfirm() | |
+| new IntegerType() | |
+| new TextArea() | |
+| new CKEditor() | |
+| new TrueFalse() | |
+| new RadioButton([...]) | |
+| new Dropdown() | |
+| new DropdownManyToOne() | |
+| new CheckboxList() | |
+| new CheckboxManyToMany() | |
+| new Image() | |
+| new GoogleMap() | |
