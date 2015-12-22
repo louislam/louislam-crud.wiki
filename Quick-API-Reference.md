@@ -1,6 +1,14 @@
+# Table of Content
+
+* [Database Setup](http://www.redbeanphp.com/index.php?p=/connection)
+
 # Quick Notes
 
-* URL Pattern: http://{your hostname}/index.php/crud/{routeName}
+URL Pattern: 
+
+```
+http://{your hostname}/index.php/crud/{routeName}
+```
 
 # Basic Template
 
