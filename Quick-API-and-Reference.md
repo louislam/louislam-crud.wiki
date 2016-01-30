@@ -85,7 +85,7 @@ $crud->field("active")->setFieldType(new TrueFalse());
 | ------------- | :----| 
 | new Hidden() | Equivalent to `<input type="hidden" />` |
 | new TextField() | Equivalent to `<input type="text" />` |
-| new Email() | Equivalent to `<input type="email" />` |
+| new Email() | Equivalent to `<input type="email" />`. It is for HTML5 only. Be careful if you would like to use on the old browser. |
 | new Date() | |
 | new Password() | |
 | new PasswordWithConfirm() | |
