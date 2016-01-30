@@ -83,9 +83,9 @@ $crud->field("active")->setFieldType(new TrueFalse());
 
 | OBject Name    |  Description  
 | ------------- | :----| 
-| new Hidden() | Equivalent to <input type="hidden" /> |
-| new TextField() | Equivalent to <input type="text" /> |
-| new Email() | Equivalent to <input type="email" /> |
+| new Hidden() | Equivalent to `<input type="hidden" />` |
+| new TextField() | Equivalent to `<input type="text" />` |
+| new Email() | Equivalent to `<input type="email" />` |
 | new Date() | |
 | new Password() | |
 | new PasswordWithConfirm() | |
