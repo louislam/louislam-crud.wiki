@@ -87,11 +87,11 @@ $crud->field("active")->setFieldType(new TrueFalse());
 | new TextField() | Equivalent to `<input type="text" />` |
 | new Email() | Equivalent to `<input type="email" />`. It is for HTML5 only. Be careful if you would like to use on the old browser. |
 | new Date() | |
-| new Password() | |
+| new Password() | Equivalent to `<input type="password" />` |
 | new PasswordWithConfirm() | |
-| new IntegerType() | |
+| new IntegerType() |  |
 | new TextArea() | |
-| new CKEditor() | |
+| new CKEditor() |  |
 | new TrueFalse() | |
 | new RadioButton([...]) | |
 | new Dropdown() | |
