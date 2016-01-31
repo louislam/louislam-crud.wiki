@@ -73,6 +73,7 @@ $crud->run();
 | hide() | |
 | setReadOnly(true) | |
 | setRequired(true) | |
+| addValidator(closure) | ` function ($value, $postData) use ($crud) { } ` |
 
 
 # FieldType
