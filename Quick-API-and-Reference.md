@@ -101,3 +101,27 @@ $crud->field("active")->setFieldType(new TrueFalse());
 | new CheckboxManyToMany() | |
 | new Image() | |
 | new GoogleMap() | |
+
+
+# CRUD Object in JavaScript
+
+```php
+        $crud->addScript(<<< HTML
+<script>
+        crud.addValidator(function (data) {
+            if (data.name != "Louis") {
+                crud.addErrorMsg("You are not Louis!");
+                return false;
+            } else {
+                return true;
+            }
+        });
+
+</script>
+HTML
+        );
+```
+
+| OBject Name    |  Description  
+| ------------- | :----| 
+| crud.addValidator(callback) | Equivalent to `<input type="hidden" />` |
