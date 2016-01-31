@@ -57,7 +57,7 @@ $crud->run();
 | hideFields([...]) | |
 | hideAllFields()| |
 | notFound() | |
-| addScript($script) | Add JavaScript to the page. You code MUST be wrapped by <script> tag. |
+| addScript($script) | Add JavaScript to the page. You code MUST be wrapped by &lt;script&gt; tag. |
 
 | Event    |  Description  
 | create(closure)| |
