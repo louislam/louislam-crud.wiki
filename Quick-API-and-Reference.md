@@ -41,8 +41,8 @@ $crud->run();
 
 | Function Name    |  Description  
 | ------------- | :----| 
-| add(routeName, closure, [tableName, displayName]) | |
-| config(closure) | |
+| add($routeName, $closure, [tableName, displayName]) | |
+| config($closure) | |
 | run() | |
 | getSlim() | |
 
@@ -50,16 +50,20 @@ $crud->run();
 
 | Function Name    |  Description  
 | ------------- | :----| 
-| field(fieldName) | |
-| find(clause, data) | |
-| findAll(clause) | |
+| field($fieldName) | |
+| find($clause, $data) | |
+| findAll($clause) | |
 | showFields([...]) | |
 | hideFields([...]) | |
 | hideAllFields()| |
+| notFound() | |
+| addScript($script) | Add JavaScript to the page. You code MUST be wrapped by <script> tag. |
+
+| Event    |  Description  
 | create(closure)| |
 | edit(closure)| |
 | listView(closure)| |
-| notFound() | |
+
 
 # Field
 
