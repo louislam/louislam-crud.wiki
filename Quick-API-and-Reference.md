@@ -105,23 +105,12 @@ $crud->field("active")->setFieldType(new TrueFalse());
 
 # CRUD Object in JavaScript
 
-```php
-        $crud->addScript(<<< HTML
-<script>
-        crud.addValidator(function (data) {
-            if (data.name != "Louis") {
-                crud.addErrorMsg("You are not Louis!");
-                return false;
-            } else {
-                return true;
-            }
-        });
+You can use $crud->addScript(...) to inject JS code to the page.
 
-</script>
-HTML
-        );
+```php
+$crud->addScript("<script> // Your JS Code Here. </script>");
 ```
 
 | OBject Name    |  Description  
 | ------------- | :----| 
-| crud.addValidator(callback) | Equivalent to `<input type="hidden" />` |
+| crud.addValidator(callback) | Add a validator using JavaScript |
