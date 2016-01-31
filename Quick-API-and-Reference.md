@@ -59,7 +59,7 @@ $crud->run();
 | notFound() | |
 | addScript($script) | Add JavaScript to the page. You code MUST be wrapped by &lt;script&gt; tag. |
 
-| Event    |  Description  
+| Event    |  Description  |
 | create(closure)| |
 | edit(closure)| |
 | listView(closure)| |
