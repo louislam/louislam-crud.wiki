@@ -1,4 +1,4 @@
-* **Available Version:** 1.0
+* **Available Version:** 1.0+
 * **Used In:** 
     * [☓] Global
     * [✓] Route
