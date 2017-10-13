@@ -1,5 +1,4 @@
-# $crud->setSearchClosure(...)
-
+**Available Version:** 1.0.23+
 
 Define your query for searching.
 ```php
