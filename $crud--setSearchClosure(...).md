@@ -6,7 +6,7 @@ Define your query for searching.
     $crud->setSearchClosure(function ($start, $rowPerPage, $keyword, $sortField, $sortOrder) {
 
         // SQL
-        return R::convertToBeans("product", R::getAll("SELECT * FROM product WHERE name LIKE ?", [
+        return R::convertToBeans("product", R::getAll("SELECT * FROM product WHERE name LIKE ? LIMIT $start, $rowPerPage", [
             "%$keyword%"
         ]));
 
@@ -25,7 +25,7 @@ Define the total count of result records:
         ]);
 
         // Lazy: Without Paging
-       return 1;
+        // return 1;
     });
 
 ```
