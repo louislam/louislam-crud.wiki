@@ -31,7 +31,7 @@ R::setup('sqlite:dbfile.db');
 $crud = new SlimLouisCRUD();
 
 $crud->add("book", function () use ($crud) {
-    $crud->showFields("id", "title",  "date");
+    $crud->showFields(["id", "title",  "date"]);
 });
 
 $crud->run();
